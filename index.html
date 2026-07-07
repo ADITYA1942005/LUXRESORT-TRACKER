@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxResort Tracker | Premium Hospitality Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="nav-left-spacer"></div>
+            <h1 class="header-title">LUXRESORT TRACKER</h1>
+            <div class="navbar-right-pack">
+                <div class="user-profile-icon" title="View Profile">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="menu-toggle" id="menu-toggle" title="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="header-dropdown-menu" id="dropdown-menu">
+            <ul class="dropdown-links-list">
+                <li><a href="#rooms"><i class="fas fa-hotel"></i> Premium Rooms</a></li>
+                <li><a href="#special-offers"><i class="fas fa-tags"></i> season-offers</a></li>
+                <li><a href="#testimonials"><i class="fas fa-comment-dots"></i> Guest reviews</a></li>
+                <li><a href="#gallery"><i class="fas fa-images"></i> Gallery</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="hotel-showcase-section" id="rooms">
+            <h2 class="section-title">Explore Premium Stays</h2>
+            <div class="horizontal-hotel-grid">
+                
+                <div class="hotel-card" data-id="ocean-oasis" data-name="The Oceanfront Oasis" data-price="7500">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=634&q=80" alt="Ocean View Suite">
+                    </div>
+                    <div class="card-details">
+                        <h3>The Oceanfront Oasis</h3>
+                        <p class="features">👑 King Suite • 🌊 Sea View • 🍳 Breakfast Free</p>
+                        <div class="rating-price-row">
+                            <span class="rating-stars"><i class="fas fa-star"></i> 4.9</span>
+                            <span class="price-tag">₹7,500/night</span>
+                        </div>
+                        <button class="book-btn">Book Accommodation</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card" data-id="alpine-ridge" data-name="Alpine Timber Ridge" data-price="6200">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=634&q=80" alt="Mountain Cabin">
+                    </div>
+                    <div class="card-details">
+                        <h3>Alpine Timber Ridge</h3>
+                        <p class="features">🪵 Cozy Cabin • 🔥 Fireplace • 🏔️ Valley View</p>
+                        <div class="rating-price-row">
+                            <span class="rating-stars"><i class="fas fa-star"></i> 4.8</span>
+                            <span class="price-tag">₹6,200/night</span>
+                        </div>
+                        <button class="book-btn">Book Accommodation</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card" data-id="urban-posh" data-name="The Urban Posh Studio" data-price="4500">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=634&q=80" alt="Urban Studio">
+                    </div>
+                    <div class="card-details">
+                        <h3>The Urban Posh Studio</h3>
+                        <p class="features">🏙️ City Center • 📶 High-Speed WiFi • ⚡ Smart Office</p>
+                        <div class="rating-price-row">
+                            <span class="rating-stars"><i class="fas fa-star"></i> 4.6</span>
+                            <span class="price-tag">₹4,500/night</span>
+                        </div>
+                        <button class="book-btn">Book Accommodation</button>
+                    </div>
+                </div>
+
+                <div class="hotel-card" data-id="heritage-palace" data-name="Grand Heritage Palace" data-price="12000">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=634&q=80" alt="Luxury Palace">
+                    </div>
+                    <div class="card-details">
+                        <h3>Grand Heritage Palace</h3>
+                        <p class="features">🏰 Royal Fort • 🏊‍♂️ Infinity Pool • 🍷 Private Butler</p>
+                        <div class="rating-price-row">
+                            <span class="rating-stars"><i class="fas fa-star"></i> 5.0</span>
+                            <span class="price-tag">₹12,000/night</span>
+                        </div>
+                        <button class="book-btn">Book Accommodation</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="animated-ad-section" id="special-offers">
+            <div class="vertical-ad-banner">
+                <div class="ad-badge">LIMITED VOUCHER</div>
+                <h2>Unlock Monsoon Serenity</h2>
+                <p>Get flat 25% off on active selections using tracker code: <strong>MONSOON26</strong></p>
+                <div class="moving-line"></div>
+            </div>
+        </section>
+
+        <section class="reviews-section" id="testimonials">
+            <h2 class="section-title">Guest Testimonials</h2>
+            <div class="reviews-grid">
+                <div class="review-card product-card">
+                    <div class="product-info">
+                        <div class="stars rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="review-text">"Breathtaking ocean view. The room service was top-notch."</p>
+                        <h3>- Mukesh Gupta</h3>
+                    </div>
+                </div>
+                <div class="review-card product-card">
+                    <div class="product-info">
+                        <div class="stars rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="review-text">"The alpine fireplace aesthetic made our weekend retreat special."</p>
+                        <h3>- Denis Haaland</h3>
+                    </div>
+                </div>
+                <div class="review-card product-card">
+                    <div class="product-info">
+                        <div class="stars rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <p class="review-text">"Super clean urban studio. WiFi was lightning fast for remote work."</p>
+                        <h3>- Rajeshwari Verma</h3>
+                    </div>
+                </div>
+                <div class="review-card product-card">
+                    <div class="product-info">
+                        <div class="stars rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="review-text">"Pure royal treatment at the palace. High fidelity interfaces!"</p>
+                        <h3>- Aditya</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <h2 class="section-title">Visual Aesthetics</h2>
+            <div class="gallery-collage-grid">
+                <div class="gallery-item item-1"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Resort Lounge"></div>
+                <div class="gallery-item item-2"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=80" alt="Mountain View"></div>
+                <div class="gallery-item item-3"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=600&q=80" alt="Suite Bedding"></div>
+                <div class="gallery-item item-4"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80" alt="Resort Spa Pool"></div>
+            </div>
+        </section>
+
+        <section class="status-tracker-strip">
+            <div class="tracker-metrics-wrapper">
+                <div class="metric-block"><span class="metric-num">250+</span><span class="metric-label">Verified Resorts</span></div>
+                <div class="metric-block"><span class="metric-num">12K+</span><span class="metric-label">Global Explorers</span></div>
+                <div class="metric-block"><span class="metric-num">24/7</span><span class="metric-label">Active Check-ins</span></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-block office-info">
+                <h3>LuxResort Tracker</h3>
+                <p>The definitive tracking platform for premier boutique stays, global luxury suites, and high-end resort booking analytics.</p>
+                <p><i class="fas fa-globe"></i> Global Operations Portal</p>
+            </div>
+            <div class="footer-block customer-care-links">
+                <h3>Customer Care</h3>
+                <ul class="footer-project-list">
+                    <li><a href="#"><i class="fas fa-shield-alt"></i> Secure Reservation Guarantee</a></li>
+                    <li><a href="#"><i class="fas fa-history"></i> Cancellation Policy</a></li>
+                    <li><a href="#"><i class="fas fa-headset"></i> 24/7 Desk Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-block corporate-directory">
+                <h3>Explore Portal</h3>
+                <ul class="footer-project-list">
+                    <li><a href="#rooms"><i class="fas fa-angle-right"></i> Premium Properties</a></li>
+                    <li><a href="#testimonials"><i class="fas fa-angle-right"></i> Verified Reviews</a></li>
+                    <li><a href="#gallery"><i class="fas fa-angle-right"></i> Visual Aesthetics</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <p>© 2026 LuxResort Tracker Infrastructure. Secured E-Commerce Operations Setup.</p>
+        </div>
+    </footer>
+
+    <div class="profile-modal-overlay" id="profile-modal">
+        <div class="profile-modal-card">
+            <div class="modal-close-btn" id="modal-close">&times;</div>
+            
+            <div class="modal-state-block" id="modal-login-state">
+                <h3 class="modal-head">Customer Authentication</h3>
+                <p class="modal-sub">Access your customized luxury accommodation dashboard pipelines.</p>
+                <form id="login-system-form" class="modal-form">
+                    <div class="input-group">
+                        <label><i class="fas fa-user"></i> Full Name</label>
+                        <input type="text" id="cust-name" placeholder="e.g. enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label><i class="fas fa-envelope"></i> Email Address</label>
+                        <input type="email" id="cust-email" placeholder="abc@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label><i class="fas fa-phone"></i> Contact Number</label>
+                        <input type="tel" id="cust-phone" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">Initialize Dashboard</button>
+                </form>
+            </div>
+
+            <div class="modal-state-block hidden" id="modal-dashboard-state">
+                <h3 class="modal-head">Reservation Console</h3>
+                <div class="user-welcome-tag">Welcome Back, <span id="user-display-name">Guest</span>!</div>
+                
+                <div class="ledger-card">
+                    <div class="ledger-row"><strong>Account Status:</strong> <span class="badge active-badge">Verified Client</span></div>
+                    <div class="ledger-row"><strong>Registered Email:</strong> <span id="user-display-email">-</span></div>
+                </div>
+
+                <h4 class="sub-ledger-title"><i class="fas fa-concierge-bell"></i> Active Accommodations</h4>
+                <div id="accommodation-active-view" class="accommodation-box">
+                    <p class="no-booking-text">No active reservations found in tracker index. Click "Book Accommodation" on any stay package card above to initialize booking telemetry!</p>
+                </div>
+                
+                <button type="button" id="logout-btn" class="modal-logout-btn">Terminate Session</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-notification" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
